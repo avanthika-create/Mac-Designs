@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Graphic Design Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<img src="images/background2.png" class="background">
+
+<!-- WINDOWS -->
+<img id="home" class="window" src="images/home-2.png">
+<img id="me" class="window" src="images/me.png">
+<img id="about" class="window" src="images/about2.png">
+<img id="work" class="window" src="images/work.png">
+
+<!-- DOCK -->
+<div class="dock">
+
+    <button id="dock-home" onclick="show('home')">
+        <img src="images/logo1.png" class="dock-icon">
+    </button>
+
+    <button id="dock-me" onclick="show('me')">
+        <img src="images/logo2.png" class="dock-icon">
+    </button>
+
+    <button id="dock-about" onclick="show('about')">
+        <img src="images/logo3.png" class="dock-icon">
+    </button>
+
+    <button id="dock-work" onclick="show('work')">
+        <img src="images/logo4.png" class="dock-icon">
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+<svg id="genie-svg" class="genie-svg">
+    <path id="genie-path"></path>
+</svg>
+
+</body>
+</html>
